@@ -13,7 +13,7 @@
 
 ## 🧑‍💻 About Me
 
-I'm a second-year B.Tech student in Computer Science Engineering (AI & ML) at **IILM University, Greater Noida** (2024–2028). I build intelligent systems that solve real-world problems — from real-time weapon detection to stock price forecasting with LSTMs.
+I'm a third-year B.Tech student in Computer Science Engineering (AI & ML) at **IILM University, Greater Noida** (2024–2028). I build intelligent systems that solve real-world problems — from real-time weapon detection to stock price forecasting with LSTMs.
 
 - 🔭 Currently working on **Computer Vision & Deep Learning** projects
 - 🌱 Exploring **YOLOv12, PyTorch, transfer learning**
